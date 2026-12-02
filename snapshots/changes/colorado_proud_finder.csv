@@ -1,7 +1,24 @@
 change,key,business_name,city,field,old,new
-new,business_profile_1653,"Carey's Cottage, LLC",Longmont,,,
-new,business_profile_1650,JC ranch and livestock llc,Sterling,,,
-new,business_profile_1652,Peak & Petal,Bayfield,,,
-changed,business_profile_1606,Wildcraft Markets,Fort Collins,business_name,Wildcraft Farmers Markets,Wildcraft Markets
-changed,business_profile_1606,Wildcraft Markets,Fort Collins,latitude,40.5423483,
-changed,business_profile_1606,Wildcraft Markets,Fort Collins,longitude,-105.0725465,
+new,business_profile_1675,"Bar T Yak Ranch, LLC",Gunnison,,,
+new,business_profile_1669,Buckhead Meat Denver,Denver,,,
+new,business_profile_1667,ChoopanFarm LLC,Longmont,,,
+new,business_profile_1670,Cretonic,LITTLETON,,,
+new,business_profile_1671,Crumb + Poppies Microbakery,Monument,,,
+new,business_profile_1678,EcoHarvest Systems LLC DBA EcoHarvest Greens,Fort Collins,,,
+new,business_profile_1662,Edward Shober Cattle,Leadville,,,
+new,business_profile_1665,Fordovan LLC,Frisco,,,
+new,business_profile_1673,Foxfire Mushrooms,Longmont,,,
+changed,business_profile_484,Horizon Verjus Company,Littleton,website,,https://www.horizonverjus.com
+changed,business_profile_484,Horizon Verjus Company,Littleton,latitude,39.5823596,
+changed,business_profile_484,Horizon Verjus Company,Littleton,longitude,-105.0718614,
+new,business_profile_1657,Joy Bakes,Lakewood,,,
+new,business_profile_1677,Lupine Loaves,Lafayette,,,
+new,business_profile_1666,Rural Mural,Aurora,,,
+new,business_profile_1674,Smoky Hill Harvest,aurora,,,
+changed,business_profile_1452,White Peaks Bison Ranch,,city,Deer Trail,
+changed,business_profile_1452,White Peaks Bison Ranch,,zip,80105,
+changed,business_profile_1452,White Peaks Bison Ranch,,products,,"Animal & Pet Food, Buffalo, Hamburgers, Local Delivery, Meat, Poultry & Game, Soups & Stews, Two-Year Old Bulls, Yearling / Open Heifers, Yearling Bulls"
+changed,business_profile_1452,White Peaks Bison Ranch,,latitude,39.6149821,
+changed,business_profile_1452,White Peaks Bison Ranch,,longitude,-104.0444033,
+changed,business_profile_1606,Wildcraft Markets,Fort Collins,products,"Animal & Pet Food, Bagels, Baked Goods, Body Care Products, Butter, Candy & Confections, Cheese, Coffee, Condiments & Sauces, Distilled Spirits, Dog Treats, Eggs, Essential Oils, Fruit, Jam, Jam, Jelly & Preserves, Mushrooms, Pickles & Pickled Products, Salsa, Vegetables, Winter Events & Activities","Animal & Pet Food, Bagels, Baked Goods, Beans, Beef, Beverage Products, Body Care Products, Butter, Candy & Confections, Carrots, Cauliflower, Chard, Cheese, Cilantro, Coffee, Coffee Beans, Condiments & Sauces, Crab, Distilled Spirits, Dog Treats, Eggs, Essential Oils, Fruit, Jam, Jam, Jelly & Preserves, Mushrooms, Pickles & Pickled Products, Salmon, Salsa, Soups & Stews, Tomatoes, Tortillas, Turnips, Vegetables, Winter Events & Activities, Winter Squash, Zucchini"
+changed,business_profile_1606,Wildcraft Markets,Fort Collins,snap,,Yes
